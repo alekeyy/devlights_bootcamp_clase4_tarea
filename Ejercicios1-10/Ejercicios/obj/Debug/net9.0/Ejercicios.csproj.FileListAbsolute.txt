@@ -1,0 +1,14 @@
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\Ejercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\Ejercicios.AssemblyInfoInputs.cache
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\Ejercicios.AssemblyInfo.cs
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\Ejercicios.csproj.CoreCompileInputs.cache
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\bin\Debug\net9.0\Ejercicios.exe
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\bin\Debug\net9.0\Ejercicios.deps.json
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\bin\Debug\net9.0\Ejercicios.runtimeconfig.json
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\bin\Debug\net9.0\Ejercicios.dll
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\bin\Debug\net9.0\Ejercicios.pdb
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\Ejercicios.dll
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\refint\Ejercicios.dll
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\Ejercicios.pdb
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\Ejercicios.genruntimeconfig.cache
+C:\Users\pc\Documents\Proyectos\DevLights Bootcamp\10-23\Ejercicios1-10\Ejercicios\obj\Debug\net9.0\ref\Ejercicios.dll
